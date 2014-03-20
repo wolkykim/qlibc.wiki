@@ -1,13 +1,5 @@
 # qLibc Project
 
-* The project home has moved into GitHub - 3/20/2014
-* WE MADE BIG CHANGES IN 2.x RELEASE. **
-  * Whole naming convention got changed.
-  * Now extensions are separated from main libqlibc.a and provided as libqlibcext.a.
-  * A lot of improvements in containers especially qlisttbl().
-  * Murmur3 hash (32-bit and 128-bit) has newly introduced and now containers use Murmur3 hashing instead of FNV1 hashing for better spreading and performance.
-  * Apache-style configuration file parser has introduced as a qLibc extension in version 2.1.0.
-
 ## What's qLibc?
 
 The goal of qLibc project is to provide a **simple but powerful general purpose C/C++ library** which includes all kinds of containers and general library routines. It provides ready-made set of common container APIs with constant look that can be used with any built-in types and with any user-defined types.
