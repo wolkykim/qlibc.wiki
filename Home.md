@@ -12,7 +12,7 @@ All of the deliverable code in qLibc has been written from scratch (except of MD
 
 ## API Reference
 
-* [qlibc Core API Reference](http://www.qdecoder.org/qlibc/reference/qlibc/files.html)
+* [qlibc Core API Reference](http://wolkykim.github.io/qlibc/doc/qlibc/files.html)
   * Containers
     * List --- Doubly Linked List.
     * List Table --- KEY/VALUE paired table implemented on linked-list.
@@ -31,7 +31,7 @@ All of the deliverable code in qLibc has been written from scratch (except of MD
     * System
     * Time
 
-* [qLibc Extension API Reference](http://www.qdecoder.org/qlibc/reference/qlibcext/files.html)
+* [qLibc Extension API Reference](http://wolkykim.github.io/qlibc/doc/qlibcext/files.html)
   * INI-style Configuration File Parser.
   * Apache-style Configuration File Parser.
   * Rotating File Logger.
