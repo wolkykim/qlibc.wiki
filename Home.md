@@ -48,40 +48,43 @@ We used this concept as much as possible because it simplifies the thinking way 
  
 See the example below to see how it works.
 
-> // create a hash-table with hash range 100.
-> // Hash range does NOT mean maximum number of elements. Refer API doc.
-> qhashtbl_t *tbl = qhashtbl(100);
->
-> // add an element which key name is "score".
-> int x = 12345;
-> tbl->put(tbl, "score", &x, sizeof(int));
->
-> // get the value of the element.
-> int *px = tbl->get(tbl, "score", NULL, true);
-> if(px != NULL) {
->         printf("%d\n", *px);             
->         free(px);
-> }
->
-> // release table
-> tbl->free(tbl);
+```
+// create a hash-table with hash range 100.
+// Hash range does NOT mean maximum number of elements. Refer API doc.
+qhashtbl_t *tbl = qhashtbl(100);
+
+// add an element which key name is "score".
+int x = 12345;
+tbl->put(tbl, "score", &x, sizeof(int));
+
+// get the value of the element.
+int *px = tbl->get(tbl, "score", NULL, true);
+if(px != NULL) {
+  printf("%d\n", *px);             
+  free(px);
+}
+
+// release table
+tbl->free(tbl);
+```
 
 Here is a same implementation of above code but using Linked-List-Table container.
 
-> // create a linked-list-table.
-> qlisttbl_t *tbl = qlisttbl();
->
-> // add an element which key name is "score".
-> int x = 12345;
-> tbl->put(tbl, "score", &x, sizeof(int), true);
->
-> // get the value of the element.
-> int *px = tbl->get(tbl, "score", NULL, true);
-> if(px != NULL) {
->         printf("%d\n", *px);             
->         free(px);
-> }
->
-> // release table
-> tbl->free(tbl);
-</code>
+```
+// create a linked-list-table.
+qlisttbl_t *tbl = qlisttbl();
+
+// add an element which key name is "score".
+int x = 12345;
+tbl->put(tbl, "score", &x, sizeof(int), true);
+
+// get the value of the element.
+int *px = tbl->get(tbl, "score", NULL, true);
+if(px != NULL) {
+  printf("%d\n", *px);             
+  free(px);
+}
+
+// release table
+tbl->free(tbl);
+```
