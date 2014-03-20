@@ -1,4 +1,5 @@
-## News
+# qLibc Project
+
 * The project home has moved into GitHub - 3/20/2014
 * WE MADE BIG CHANGES IN 2.x RELEASE. **
   * Whole naming convention got changed.
