@@ -19,8 +19,6 @@ All of the deliverable code in qLibc has been written from scratch (except of MD
 
 ## API Reference
 
-## Features
-
 * [qlibc Core API Reference](http://www.qdecoder.org/qlibc/reference/qlibc/files.html)
   * Containers
     * List --- Doubly Linked List.
