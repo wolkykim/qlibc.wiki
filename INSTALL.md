@@ -1,81 +1,104 @@
 Installing qLibc
 ================
 
-Configure
-=========
+qLibc supports POSIX-compliant operating systems, including Linux, MacOS X and most of Unix systems. Windows OS is supported with most of features.
 
-Configure compile option by executing included "configure" script.
+## Configure
+
+### Linux and most of Unix systems.
+
+Run "configure" command.
 
 ```
 $ ./configure
 ```
 
-By default qLibc will be install on /usr/local/{include,lib}, so use --prefix option if you want to change the installation path.
+By default qLibc will be installed in `/usr/local/{include,lib}`, so use `--prefix` option if you want to change the installation path:
 
 ```
 $ ./configure --prefix=/usr/local/qlibc
 ```
 
-For those who use qLibc in multi-threaded programming model and want qLibc handle thread-safe operation internally by itself.
-
-```
-$ ./configure --enable-threadsafe
-```
-
-For those who don't want to build the extension library, libqlibcext.
+For those who don't want to build the extension library `libqlibcext`:
 
 ```
 $ ./configure --disable-ext
 ```
 
-For those who want HTTPS support in qhttpclient extension.
+For those who want HTTPS support in `qhttpclient` extension:
 
 ```
 $ ./configure --with-openssl
 ```
 
-To see detailed configure options, use --help option.
+To see detailed configure options, use `--help` option:
 
 ```
 $ ./configure --help
 ```
 
-Compile
-=======
+### MacOS X and Windows systems
 
-Type make to compile the source codes.
+Run "cmake" command.
+
+```
+$ cmake .
+```
+
+In many systems, CMake needs to be installed separately. qlibc requires CMake version 2.8.12 or above.
+Currently, we're focusing on getting the library compiled on those machines using cmake thus it doesn't provide the full configure options as we provide in configure command.
+
+## Compile
+
+Run `make` in your terminal to compile the source code:
 
 ```
 $ make
 ```
 
-Install
-=======
+## Install
 
-This command will install qLibc on your system. By default, the directory prefix is "/usr/local" so it will be install on /usr/local/include and /usr/local/lib.
+This command will install `qLibc` on your system. By default, the directory prefix is "/usr/local" so header files will be installed into `/usr/local/include` and library files will be installed into `/usr/local/lib`:
 
 ```
 $ make install
 ```
 
-This will only install header files and library(archive; static and dynamic) files.
-The documentations in "doc" directory will not be installed, so make a copy of it by yourself if you want to keep it.
+This will only install header files and library(archive; static and dynamic) files. The document files in the "doc" directory will not be installed, so please make a copy of it by yourself if you want to keep it in the system.
 
-Uninstall
-=========
+## Uninstall
 
-qLibc can be completely removed from the system.
+`qLibc` can be completely removed from the system.
 
 ```
 $ make uninstall
 ```
 
-Test
-====
+## Examples and Unit Tests.
 
-Sample sources and API document are provided with the package in the "examples" and "doc" directories.
+Analyzing the example code is probably a best starting point to being familiar with qlibc, but please note that the examples were written as simply as possible just to show the sample usages.
 
-The examples also can be compiled by typing "make" command in the "examples" directory.
+As a reminder, example codes and API documents are provided with the package in the "examples" and "doc" directories.
 
-Analyzing the example codes is probably best starting point.
-But be aware that the examples were written as simple as it can be just to give you straight-forward ideas, so please refer included API document for more details.
+### Run Examples
+
+The examples also can be compiled by running "make" command in the "examples" directory.
+
+```
+$ cd examples
+$ make
+```
+
+If you're using cmake to configure the qlibc package, it will not generate Makefile for codes in examples.
+
+### Run Unit Tests
+
+Currently Unit Tests cover only small portion of codes. This part is in-progress area that we're looking for contributors to enrich this area. 
+
+Unit tests can be compiled and run as following.
+
+```
+$ cd tests
+$ make
+$ make run
+```
